@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mapa Sonoro do Oceano</title>
+    <style>
+        /* Fonte e cores */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            color: #034f84;
+            background: url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1950&q=80') no-repeat center center fixed;
+            background-size: cover;
+        }
+
+        /* Overlay para texto mais legível */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(255, 255, 255, 0.301);
+            z-index: -1;
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: rgba(1, 47, 74, 0.9);
+            color: white;
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+        }
+
+        header p {
+            margin: 0.5rem 0 0 0;
+            font-size: 1.2rem;
+        }
+
+        /* Navegação */
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            background-color: rgba(2, 136, 209, 0.9);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+            margin: 0.5rem;
+            font-weight: bold;
+            transition: background 0.3s;
+            border-radius: 5px;
+        }
+
+        nav a:hover {
+            background-color: rgba(2, 119, 189, 0.9);
+        }
+
+        /* Seções */
+        section {
+            max-width: 900px;
+            margin: 2rem auto;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+        }
+
+        h2 {
+            color: #012f4a;
+        }
+
+        /* Botões */
+        button {
+            padding: 0.6rem 1.2rem;
+            margin-top: 1rem;
+            background-color: #0288d1;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+
+        button:hover {
+            background-color: #0277bd;
+        }
+
+        /* Rodapé */
+        footer {
+            text-align: center;
+            padding: 1rem;
+            background-color: rgba(1, 47, 74, 0.9);
+            color: white;
+            margin-top: 2rem;
+        }
+
+        /* Áudio escondido */
+        audio {
+            display: none;
+        }
+
+        /* Responsividade */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 2rem;
+            }
+
+            nav a {
+                padding: 0.8rem;
+                margin: 0.3rem;
+                font-size: 0.9rem;
+            }
+
+            section {
+                padding: 1.5rem;
+                margin: 1rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Mapa Sonoro do Oceano</h1>
+        <p>Uma jornada pelos sons, culturas e alertas do mar</p>
+    </header>
+
+    <nav>
+        <a href="#estacao1">Estação 1</a>
+        <a href="#estacao2">Estação 2</a>
+        <a href="#estacao3">Estação 3</a>
+        <a href="#estacao4">Estação 4</a>
+    </nav>
+
+    <section id="estacao1">
+        <h2>Estação 1 – Introdução cultural: “O Canto da Sereia”</h2>
+        <p>
+            Bem-vindo(a) ao início do nosso Mapa Sonoro do Oceano. Aqui começa uma jornada que é tanto científica quanto
+            espiritual, tanto humana quanto marinha.
+            Antes de falarmos de dados e fenômenos, falamos de vida, de fé e de memória.
+            <br><br>
+            O <strong>mar</strong> nunca foi apenas um cenário — ele é uma presença viva, cheia de vozes, lendas e
+            segredos.
+            O <strong>canto da sereia</strong> simboliza o poder desse mistério: o som que atrai e assusta, que seduz e
+            avisa.
+            Nas religiões afro-brasileiras, o mar é morada de divindades:
+            <strong>Iemanjá</strong>, mãe das águas salgadas, acolhe, protege e guia;
+            <strong>Oxum</strong>, senhora das águas doces, traz beleza, fertilidade e amor.
+            <br><br>
+            O som dos tambores e cânticos que as celebram é uma ponte entre o humano e o natural, atravessando séculos.
+            Aqui, o som do mar se mistura com o som da fé — e assim começamos este percurso: ouvindo o oceano como parte
+            de nós.
+            <br><br>
+            Mas o mar também fala por meio dos seus habitantes, e na próxima estação, vamos descobrir como os animais
+            marinhos se comunicam através das águas.
+        </p>
+        
+    </section>
+
+    <section id="estacao2">
+        <h2>Estação 2 – Comunicação aquática: Golfinhos e Baleias</h2>
+        <p>
+            Agora mergulhamos mais fundo. O oceano é uma imensa rede de vozes, e aqui você vai ouvir algumas das mais
+            fascinantes: os golfinhos e as baleias.
+            Para esses seres, o som é tudo — é o que os olhos são para nós. Eles se comunicam por meio de cliques,
+            assobios e cantos que viajam quilômetros de distância, a chamada ecolocalização — um sonar natural que lhes
+            permite enxergar com os ouvidos.
+            <br><br>
+            Mas imagine tentar conversar em meio a um barulho ensurdecedor. É o que acontece hoje no mar. Ruídos humanos
+            — navios, motores, perfurações — transformaram o oceano em caos. Baleias mudam rotas, golfinhos se perdem, e
+            a harmonia natural se perde.
+            <br><br>
+            Quando o ser humano impõe seu som sobre o som da natureza, ele silencia línguas que existiam muito antes da
+            nossa.
+            Na próxima estação, o som do progresso estará presente, afetando toda a cadeia da vida marinha — do plâncton
+            aos grandes predadores.
+        </p>
+        
+    </section>
+
+    <section id="estacao3">
+        <h2>Estação 3 – Impacto da tecnologia: Navios, Consumo e Cadeia Alimentar</h2>
+        <p>
+            Agora o som muda. Ele é grave, metálico, constante — o som dos navios cargueiros, das máquinas, do comércio
+            mundial.
+            Este ruído representa o preço do nosso consumo. Cada contêiner transportado carrega também um impacto
+            invisível — acústico e ecológico.
+            <br><br>
+            O barulho altera peixes, baleias e corais. Até o plâncton, base de toda a vida marinha, sofre consequências.
+            O plâncton produz mais da metade do oxigênio que respiramos, e quando ele é afetado, todo o planeta respira
+            com dificuldade.
+            <br><br>
+            O som das máquinas substitui o som do mar, e a harmonia natural se transforma em ruído industrial. A
+            tecnologia deveria servir à vida — mas sem equilíbrio, torna-se uma ameaça silenciosa.
+            <br><br>
+            Na próxima estação, vamos ouvir o que as chamadas energias limpas têm a dizer, e como elas também interferem
+            no equilíbrio do oceano.
+        </p>
+
+    </section>
+
+    <section id="estacao4">
+        <h2>Estação 4 – Crítica às eólicas: O som da “energia limpa”</h2>
+        <p>
+            Chegamos à última estação do nosso percurso: o ponto mais reflexivo e talvez mais incômodo.
+            Aqui falamos das usinas eólicas, símbolos da energia limpa.
+            O vento que move as turbinas é natural, mas o som que elas produzem não é neutro.
+            Frequências de baixa vibração atravessam o mar, alterando a vida marinha e até a rotina das comunidades
+            humanas próximas.
+            <br><br>
+            Baleias e golfinhos perdem orientação, espécies sensíveis fogem, pescadores percebem mudanças nos peixes e
+            no ambiente.
+            A energia limpa mostra que, às vezes, o progresso vem disfarçado de silêncio — mas o mar sente.
+            <br><br>
+            Não é ser contra as eólicas, é pensar criticamente sobre sustentabilidade. Uma energia que fere o equilíbrio
+            da vida marinha não é realmente limpa, é apenas ruído pintado de verde.
+            <br><br>
+            O Mapa Sonoro do Oceano termina aqui, mas o convite continua: ouvir o planeta antes que ele se canse de
+            falar.
+        </p>
+        
+    </section>
+
+    <footer>
+        <p>Mapa Sonoro do Oceano &copy; 2025 | Projeto Cultural e Científico</p>
+    </footer>
+
+    <script>
+        function playAudio(id) {
+            const audio = document.getElementById(id);
+            audio.pause();
+            audio.currentTime = 0;
+            audio.play();
+        }
+    </script>
+
+</body>
+
+</html>
